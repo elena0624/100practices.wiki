@@ -1,0 +1,3 @@
+複習一下python script自動執行腳本功能
+
+但其實若要做到真正定時截圖類似功能，PIL裡面imagegrab等就有很多function了
