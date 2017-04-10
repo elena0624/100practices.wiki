@@ -8,8 +8,8 @@
 * 自動連結網關及vpn(位置錄製腳本)
 
 -----
-**預計練習項目：
-messages counter(python)、line bot(?)、R、android app(java)、爬蟲(python)、網頁、server、虛擬機......
+**預計練習項目：**
+* messages counter(python)、line bot(?)、R、android app(java)、爬蟲(python)、網頁、server、虛擬機......
 -----
 **參考資料：**
 
