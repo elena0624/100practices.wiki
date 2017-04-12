@@ -9,7 +9,7 @@
 
 -----
 **預計練習項目：**
-* messages counter(python)、line bot(?)、R、android app(java)、爬蟲(python)、網頁、server、虛擬機......
+* messages counter(python)、line bot(?)、R、android app(java)、爬蟲(python)、網頁(css,js,wordpress)、server、虛擬機......
 -----
 **參考資料：**
 
